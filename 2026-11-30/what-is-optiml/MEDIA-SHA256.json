@@ -1,0 +1,34 @@
+{
+ "piece": "what-is-optiml",
+ "week": "2026-11-30",
+ "files": {
+  "what-is-optiml_01.png": {
+   "bytes": 1293299,
+   "sha256": "1f08212def8579c5b463c1e605d91133b627fb0ba4d42ef7142c8939e91391fd"
+  },
+  "what-is-optiml_02.png": {
+   "bytes": 684624,
+   "sha256": "27b2c1e6b3f08fe7ba06d06334c8f7b25265dad4220e9d31f4853112c1143dfe"
+  },
+  "what-is-optiml_03.png": {
+   "bytes": 681273,
+   "sha256": "9d7aee1a73a7567b30e42268af0cc7c634bfc01ca8869cf3113f0ccdbfdbc36d"
+  },
+  "what-is-optiml_04.png": {
+   "bytes": 641415,
+   "sha256": "9c6d3a99d3397b0fec7d20b4c12e26a6957077d69d712292f420afd36d97847f"
+  },
+  "what-is-optiml_05.png": {
+   "bytes": 633816,
+   "sha256": "270b223362d03279c07ae43c9e91637b63c4e18a1b57dc64619ab9f037ce42cb"
+  },
+  "what-is-optiml_06.png": {
+   "bytes": 689268,
+   "sha256": "3fa182f57c8f98929c6b2f25cbe18d9a06e4edb4802d9c3b1fb0e8933e5c2872"
+  },
+  "what-is-optiml_07.png": {
+   "bytes": 1354668,
+   "sha256": "bd9d3761059f9bb99b929734b684a6779765911e663b804a780626e39b60ec84"
+  }
+ }
+}
