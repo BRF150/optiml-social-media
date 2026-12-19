@@ -1,0 +1,14 @@
+{
+ "piece": "just-tell-it-what-you-want",
+ "week": "2026-12-21-ig",
+ "files": {
+  "OptiML_JustTellItWhatYouWant_15.0s_instagram_1080x1920.mp4": {
+   "bytes": 10183473,
+   "sha256": "8fecdf2f91374fc865389af74e482f14ace17852c6e0b557fd17c2c1a009dac2"
+  },
+  "cover_cover_alternative_the_request_1080x1920.jpg": {
+   "bytes": 290247,
+   "sha256": "e4e1f095a3255279f9ac968113a53e5e141ec80f32ea445bdf6e3390a1f48c87"
+  }
+ }
+}
