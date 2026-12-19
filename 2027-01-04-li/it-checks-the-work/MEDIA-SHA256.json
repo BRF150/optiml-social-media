@@ -1,0 +1,22 @@
+{
+ "piece": "it-checks-the-work",
+ "week": "2027-01-04-li",
+ "files": {
+  "it-checks-the-work_01.png": {
+   "bytes": 95359,
+   "sha256": "ef25578bdfacb7e916d97a02b9bd0f3408ba4ca81833092ea84c3ba1fe55b5a3"
+  },
+  "it-checks-the-work_02.png": {
+   "bytes": 211302,
+   "sha256": "f3c40e5b6666d1325782eb5531d78a34da9e8c5e1d85dd83bd618679ef37440b"
+  },
+  "it-checks-the-work_03.png": {
+   "bytes": 108913,
+   "sha256": "687abb68dff99be632381bedb2b906b812a307d4d44d659f750cd8ad4e5acf7f"
+  },
+  "it-checks-the-work_04_web.png": {
+   "bytes": 108463,
+   "sha256": "7eb2de77b2a47469a4723879be85f2894bd61e4ae6cca3f7597a68bbda1553d9"
+  }
+ }
+}
