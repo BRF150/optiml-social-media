@@ -1,0 +1,22 @@
+{
+ "piece": "your-computer-has-amnesia",
+ "week": "2027-01-04-ig",
+ "files": {
+  "your-computer-has-amnesia_01.png": {
+   "bytes": 124056,
+   "sha256": "9efe5cbca2d254a8b9150280b07089bc4dc0d91411870ecd90f12b26513464b6"
+  },
+  "your-computer-has-amnesia_02.png": {
+   "bytes": 121994,
+   "sha256": "bfb949c93243c0fce76b2f79d6c9aef5e5f7be5ba9d4ac3a5765e46a6b50a8dd"
+  },
+  "your-computer-has-amnesia_03.png": {
+   "bytes": 192016,
+   "sha256": "2961a92920a70dab14aa4a0123a188558570b5bd51caf93ecd4a767445f5c567"
+  },
+  "your-computer-has-amnesia_04.png": {
+   "bytes": 715339,
+   "sha256": "dc35abfd74318d6f01b80e84c2b08871508dfe1f9acaa97124cc687a3d3f1549"
+  }
+ }
+}
